@@ -1,6 +1,6 @@
 GYM PROGRESS - VERSIONE 0.13 (Android / Capacitor)
 
-Funzioni mantenute dalla versione 0.12:
+Funzioni mantenute dalla versione 0.11:
 - Creazione libera delle giornate e degli esercizi.
 - Programmazione di serie e ripetizioni previste.
 - Intensità: cedimento tecnico oppure RIR 0/1.
