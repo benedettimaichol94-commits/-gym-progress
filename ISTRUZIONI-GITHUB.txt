@@ -1,0 +1,20 @@
+GYM PROGRESS 0.13 - COMPILAZIONE APK CON GITHUB ACTIONS
+
+1. Crea un repository GitHub nuovo, ad esempio "gym-progress".
+2. Estrai sul computer il contenuto di questo ZIP.
+3. Carica nel repository TUTTI i file e le cartelle contenuti nella cartella del progetto.
+   Importante: la cartella .github deve essere presente nella radice del repository.
+4. Fai il commit dei file sul ramo main.
+5. Apri la scheda Actions del repository.
+6. Se richiesto, abilita GitHub Actions per il repository.
+7. Seleziona "Build Gym Progress Android APK" e premi "Run workflow".
+8. Attendi che il workflow termini con esito verde.
+9. Apri la singola esecuzione completata e scarica l'artifact
+   "Gym-Progress-Android-APK".
+10. Estrai l'artifact scaricato: contiene app-debug.apk.
+
+NOTA:
+- Il workflow viene eseguito anche automaticamente a ogni push sul ramo main.
+- Questo workflow genera un APK debug, non un APK firmato per la pubblicazione su Google Play.
+- I dati dell'app sono locali sul dispositivo. Esporta un backup prima di aggiornare o reinstallare.
+- La compilazione effettiva deve essere verificata eseguendo il workflow su GitHub.
