@@ -1,4 +1,4 @@
-GYM PROGRESS - VERSIONE 0.13 (Android / Capacitor)
+GYM PROGRESS - VERSIONE 0.12 (Android / Capacitor)
 
 Funzioni mantenute dalla versione 0.11:
 - Creazione libera delle giornate e degli esercizi.
@@ -10,7 +10,7 @@ Funzioni mantenute dalla versione 0.11:
 - Foto e video caricabili dal telefono.
 - Esercizi saltati recuperabili prima di terminare la sessione.
 
-NOVITA' 0.13:
+NOVITA' 0.12:
 - Backup esportabile e ripristino da file JSON direttamente dall’app.
 - Le note dell'allenamento si salvano automaticamente mentre scrivi.
 - La sessione in corso e le note vengono conservate localmente: se chiudi o ricarichi l'app, dalla panoramica puoi riprendere la sessione.
