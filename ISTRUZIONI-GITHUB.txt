@@ -1,4 +1,4 @@
-GYM PROGRESS 0.13 - COMPILAZIONE APK CON GITHUB ACTIONS
+GYM PROGRESS 0.14 - COMPILAZIONE APK CON GITHUB ACTIONS
 
 1. Crea un repository GitHub nuovo, ad esempio "gym-progress".
 2. Estrai sul computer il contenuto di questo ZIP.
@@ -18,3 +18,5 @@ NOTA:
 - Questo workflow genera un APK debug, non un APK firmato per la pubblicazione su Google Play.
 - I dati dell'app sono locali sul dispositivo. Esporta un backup prima di aggiornare o reinstallare.
 - La compilazione effettiva deve essere verificata eseguendo il workflow su GitHub.
+
+NOVITA 0.14: al termine di ogni scheda compare sempre un riepilogo. Puoi recuperare esercizi saltati, completare quelli non svolti o modificare esercizi gia registrati. Il salvataggio avviene solo quando premi "Salva allenamento".
